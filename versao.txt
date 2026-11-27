@@ -1,0 +1,3 @@
+Assistente da família, demonstração (aberta, sem senha)
+publicado: 2026-11-27 13:39
+sha256 index.html: 4ce7f24ab018762673e78e715dc7e7b3bb36226bb876b5596c795cfd324fadc2
